@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samitinjay Mishra — AI/ML Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>SM<span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#certifications" class="nav-link">Certs</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <span class="theme-icon">☀</span>
+      </button>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PARTICLE CANVAS -->
+  <canvas id="particles" class="particle-canvas"></canvas>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+
+    <div class="hero-content">
+      <div class="hero-tag reveal-up">
+        <span class="tag-dot"></span> Available for Opportunities
+      </div>
+      <h1 class="hero-name reveal-up">
+        <span class="name-line">Samitinjay</span>
+        <span class="name-line name-accent">Mishra</span>
+      </h1>
+      <div class="hero-role reveal-up">
+        <span class="role-static">I build &nbsp;</span>
+        <span class="role-rotating" id="roleRotating"></span>
+        <span class="role-cursor">|</span>
+      </div>
+      <p class="hero-desc reveal-up">
+        Crafting intelligent systems at the intersection of AI, Machine Learning, and Full Stack Engineering. Turning data into decisions, models into products.
+      </p>
+
+      <div class="hero-cta reveal-up">
+        <a href="#projects" class="btn btn-primary">
+          <span>View Projects</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#" class="btn btn-ghost" id="downloadBtn">
+          <span>Download CV</span>
+          <i class="fas fa-download"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>Contact Me</span>
+        </a>
+      </div>
+
+      <div class="hero-floating-icons">
+        <div class="float-icon fi-1" title="Python"><i class="fab fa-python"></i></div>
+        <div class="float-icon fi-2" title="React"><i class="fab fa-react"></i></div>
+        <div class="float-icon fi-3" title="Django"><i class="fas fa-globe"></i></div>
+        <div class="float-icon fi-4" title="Azure"><i class="fas fa-cloud"></i></div>
+        <div class="float-icon fi-5" title="AI"><i class="fas fa-brain"></i></div>
+        <div class="float-icon fi-6" title="Database"><i class="fas fa-database"></i></div>
+        <div class="float-icon fi-7" title="ML"><i class="fas fa-microchip"></i></div>
+      </div>
+
+      <div class="hero-stats reveal-up">
+        <div class="stat-item">
+          <span class="stat-num" data-count="4">0</span><span class="stat-sym">+</span>
+          <span class="stat-label">AI Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-count="2">0</span><span class="stat-sym"></span>
+          <span class="stat-label">Certifications</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-count="1">0</span><span class="stat-sym"></span>
+          <span class="stat-label">Publication</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about-section" id="about">
+    <div class="section-inner">
+      <div class="section-label reveal-up"><span>01</span> — About</div>
+      <h2 class="section-title reveal-up">The Mind Behind<br/><em>the Models</em></h2>
+
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <p>As an <strong>MCA graduate</strong> with ServiceNow CSA &amp; CAD certifications, I specialize in building intelligent systems that bridge research and production. From Azure-powered document chatbots to YOLO-based vision models, I thrive at the intersection of <strong>AI engineering</strong> and <strong>full-stack development</strong>.</p>
+          <p>Currently working as an ML &amp; AI Intern at <strong>SynapseIndia</strong>, I've shipped enterprise-grade AI products — including a role-based document management chatbot, a WhatsApp/Facebook visa advisor bot, and predictive analytics pipelines using LLMs and traditional ML.</p>
+          <p>I believe AI should be practical, scalable, and impactful. Every model I build is designed to solve real problems.</p>
+
+          <div class="about-tags">
+            <span class="tag">Generative AI</span>
+            <span class="tag">LLMs</span>
+            <span class="tag">Computer Vision</span>
+            <span class="tag">MLOps</span>
+            <span class="tag">API Design</span>
+            <span class="tag">Azure Cloud</span>
+          </div>
+        </div>
+
+        <div class="about-skills reveal-right">
+          <div class="skill-bar-group">
+            <div class="skill-bar-item" data-skill="95">
+              <div class="sb-header"><span>Python</span><span class="sb-val">95%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="95"></div></div>
+            </div>
+            <div class="skill-bar-item" data-skill="88">
+              <div class="sb-header"><span>Generative AI / LLMs</span><span class="sb-val">88%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="88"></div></div>
+            </div>
+            <div class="skill-bar-item" data-skill="85">
+              <div class="sb-header"><span>Machine Learning</span><span class="sb-val">85%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="85"></div></div>
+            </div>
+            <div class="skill-bar-item" data-skill="82">
+              <div class="sb-header"><span>Deep Learning</span><span class="sb-val">82%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="82"></div></div>
+            </div>
+            <div class="skill-bar-item" data-skill="80">
+              <div class="sb-header"><span>Django / Flask</span><span class="sb-val">80%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="80"></div></div>
+            </div>
+            <div class="skill-bar-item" data-skill="72">
+              <div class="sb-header"><span>React</span><span class="sb-val">72%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="72"></div></div>
+            </div>
+            <div class="skill-bar-item" data-skill="78">
+              <div class="sb-header"><span>PostgreSQL / MySQL</span><span class="sb-val">78%</span></div>
+              <div class="sb-track"><div class="sb-fill" data-w="78"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section experience-section" id="experience">
+    <div class="section-inner">
+      <div class="section-label reveal-up"><span>02</span> — Experience</div>
+      <h2 class="section-title reveal-up">Where I've<br/><em>Built Things</em></h2>
+
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item reveal-left">
+          <div class="tl-dot"><i class="fas fa-brain"></i></div>
+          <div class="tl-card glass-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-title">Machine Learning & AI Intern</h3>
+                <div class="tl-company">SynapseIndia · Noida, India</div>
+              </div>
+              <div class="tl-date">Jan 2025 – Jul 2025</div>
+            </div>
+            <div class="tl-projects">
+              <div class="tl-project">
+                <div class="tl-proj-head"><i class="fas fa-robot"></i> Enterprise AI Document Chatbot</div>
+                <p>Built EO Chatbot using Azure OpenAI, Cognitive Search & Document Intelligence. Implemented role-based access (Super Admin / Admin / User) in Django + React with department-wise document management. Integrated Azure Blob Storage and Form Recognizer.</p>
+                <div class="tl-techs">
+                  <span>Azure OpenAI</span><span>Django</span><span>React</span><span>Azure Blob</span><span>Form Recognizer</span>
+                </div>
+              </div>
+              <div class="tl-project">
+                <div class="tl-proj-head"><i class="fas fa-comments"></i> Visa Advisor FAQ Bot</div>
+                <p>Automated visa eligibility assessment integrated with Twilio (WhatsApp), Meta Developer (Facebook Messenger), and HubSpot CRM. Added automated email follow-ups for lead generation.</p>
+                <div class="tl-techs">
+                  <span>Twilio</span><span>Meta API</span><span>HubSpot CRM</span><span>Flask</span>
+                </div>
+              </div>
+              <div class="tl-project">
+                <div class="tl-proj-head"><i class="fas fa-eye"></i> YOLO Medicine Detection</div>
+                <p>Trained YOLO model for prescription medicine detection integrated into a Flask web app with OpenCV preprocessing and user authentication.</p>
+                <div class="tl-techs">
+                  <span>YOLO</span><span>Flask</span><span>OpenCV</span><span>Python</span>
+                </div>
+              </div>
+              <div class="tl-project">
+                <div class="tl-proj-head"><i class="fas fa-chart-line"></i> Intelligent Data Analysis Chatbot</div>
+                <p>Built LLM-powered (Groq) chatbot with HuggingFace embeddings, parallel ETL pipelines, and ML models (RandomForest, ARIMA) for predictive analytics and automated visualization.</p>
+                <div class="tl-techs">
+                  <span>Groq LLM</span><span>HuggingFace</span><span>RandomForest</span><span>ARIMA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-right">
+          <div class="tl-dot"><i class="fas fa-graduation-cap"></i></div>
+          <div class="tl-card glass-card">
+            <div class="tl-header">
+              <div>
+                <h3 class="tl-title">MCA Graduate — 9.63 CGPA</h3>
+                <div class="tl-company">SOA University · Bhubaneswar</div>
+              </div>
+              <div class="tl-date">2022 – 2024</div>
+            </div>
+            <p>Specialized in AI/ML, database systems, and software engineering. Published research on gold price forecasting using ML in IJCRT.</p>
+            <div class="tl-techs">
+              <span>Python</span><span>ML</span><span>Deep Learning</span><span>Research</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects-section" id="projects">
+    <div class="section-inner">
+      <div class="section-label reveal-up"><span>03</span> — Projects</div>
+      <h2 class="section-title reveal-up">Things I've<br/><em>Shipped</em></h2>
+
+      <div class="projects-grid">
+
+        <div class="project-card glass-card reveal-up" data-delay="0">
+          <div class="pc-glow"></div>
+          <div class="pc-icon"><i class="fas fa-microscope"></i></div>
+          <div class="pc-tag">Deep Learning</div>
+          <h3>Cancer Detection</h3>
+          <p>Binary classification model using EfficientNet within a CNN framework for accurate cancer detection from medical imaging.</p>
+          <div class="pc-techs">
+            <span>EfficientNet</span><span>CNN</span><span>Python</span><span>TensorFlow</span>
+          </div>
+          <div class="pc-footer">
+            <div class="pc-metric"><i class="fas fa-bullseye"></i> High Accuracy Classification</div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal-up" data-delay="100">
+          <div class="pc-glow"></div>
+          <div class="pc-icon"><i class="fas fa-chart-bar"></i></div>
+          <div class="pc-tag">Machine Learning</div>
+          <h3>Gold Price Prediction</h3>
+          <p>Predictive model using ML techniques in Python with SQL data handling. Includes preprocessing, feature engineering and model evaluation.</p>
+          <div class="pc-techs">
+            <span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>SQL</span>
+          </div>
+          <div class="pc-footer">
+            <div class="pc-metric"><i class="fas fa-book"></i> Published in IJCRT</div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal-up" data-delay="200">
+          <div class="pc-glow"></div>
+          <div class="pc-icon"><i class="fas fa-tint"></i></div>
+          <div class="pc-tag">Data Science</div>
+          <h3>Water Quality Prediction</h3>
+          <p>Robust water quality prediction using multiple ML models with in-depth EDA to identify trends, patterns and quality indicators.</p>
+          <div class="pc-techs">
+            <span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Python</span>
+          </div>
+          <div class="pc-footer">
+            <div class="pc-metric"><i class="fas fa-database"></i> Multi-model EDA Pipeline</div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal-up" data-delay="0">
+          <div class="pc-glow"></div>
+          <div class="pc-icon"><i class="fas fa-file-alt"></i></div>
+          <div class="pc-tag">Enterprise AI</div>
+          <h3>AI Document Chatbot</h3>
+          <p>Enterprise-grade document management AI system using Azure OpenAI with role-based access, department-wise document retrieval and chatbot interaction.</p>
+          <div class="pc-techs">
+            <span>Azure OpenAI</span><span>Django</span><span>React</span><span>Cognitive Search</span>
+          </div>
+          <div class="pc-footer">
+            <div class="pc-metric"><i class="fas fa-users"></i> Multi-role Enterprise System</div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal-up" data-delay="100">
+          <div class="pc-glow"></div>
+          <div class="pc-icon"><i class="fas fa-passport"></i></div>
+          <div class="pc-tag">Conversational AI</div>
+          <h3>Visa Advisor Bot</h3>
+          <p>Multi-platform FAQ bot for visa eligibility with WhatsApp & Facebook Messenger integration, HubSpot CRM, and automated email follow-ups.</p>
+          <div class="pc-techs">
+            <span>Twilio</span><span>Meta API</span><span>HubSpot</span><span>Flask</span>
+          </div>
+          <div class="pc-footer">
+            <div class="pc-metric"><i class="fas fa-globe"></i> WhatsApp + Facebook</div>
+          </div>
+        </div>
+
+        <div class="project-card glass-card reveal-up" data-delay="200">
+          <div class="pc-glow"></div>
+          <div class="pc-icon"><i class="fas fa-pills"></i></div>
+          <div class="pc-tag">Computer Vision</div>
+          <h3>Medicine Detection YOLO</h3>
+          <p>YOLO-based medicine detection from doctor prescriptions. Flask web app with OpenCV preprocessing, user auth, and version control.</p>
+          <div class="pc-techs">
+            <span>YOLO</span><span>OpenCV</span><span>Flask</span><span>Python</span>
+          </div>
+          <div class="pc-footer">
+            <div class="pc-metric"><i class="fas fa-camera"></i> Real-time Vision Model</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills-section" id="skills">
+    <div class="section-inner">
+      <div class="section-label reveal-up"><span>04</span> — Skills</div>
+      <h2 class="section-title reveal-up">Tech I Work<br/><em>With Daily</em></h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-category glass-card reveal-up">
+          <div class="sc-icon"><i class="fas fa-brain"></i></div>
+          <h3>AI / ML</h3>
+          <div class="sc-tags">
+            <span>Generative AI</span>
+            <span>Machine Learning</span>
+            <span>Deep Learning</span>
+            <span>Computer Vision</span>
+            <span>NLP</span>
+            <span>YOLO</span>
+            <span>EfficientNet</span>
+            <span>LLMs</span>
+            <span>HuggingFace</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card reveal-up" style="--delay:0.1s">
+          <div class="sc-icon"><i class="fas fa-server"></i></div>
+          <h3>Backend</h3>
+          <div class="sc-tags">
+            <span>Python</span>
+            <span>Django</span>
+            <span>Flask</span>
+            <span>REST APIs</span>
+            <span>FastAPI</span>
+            <span>Twilio API</span>
+            <span>Azure OpenAI</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card reveal-up" style="--delay:0.2s">
+          <div class="sc-icon"><i class="fas fa-paint-brush"></i></div>
+          <h3>Frontend</h3>
+          <div class="sc-tags">
+            <span>React</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Responsive Design</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card reveal-up" style="--delay:0.3s">
+          <div class="sc-icon"><i class="fas fa-database"></i></div>
+          <h3>Databases</h3>
+          <div class="sc-tags">
+            <span>PostgreSQL</span>
+            <span>MySQL</span>
+            <span>Azure Blob Storage</span>
+            <span>Azure Cognitive Search</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card reveal-up" style="--delay:0.4s">
+          <div class="sc-icon"><i class="fas fa-tools"></i></div>
+          <h3>Tools & Cloud</h3>
+          <div class="sc-tags">
+            <span>Azure OpenAI</span>
+            <span>Jupyter Notebook</span>
+            <span>Google Colab</span>
+            <span>VS Code</span>
+            <span>Git</span>
+            <span>ServiceNow</span>
+            <span>OpenCV</span>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card reveal-up" style="--delay:0.5s">
+          <div class="sc-icon"><i class="fas fa-chart-pie"></i></div>
+          <h3>Data Science</h3>
+          <div class="sc-tags">
+            <span>Pandas</span>
+            <span>NumPy</span>
+            <span>Scikit-learn</span>
+            <span>Matplotlib</span>
+            <span>Seaborn</span>
+            <span>ARIMA</span>
+            <span>RandomForest</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section certs-section" id="certifications">
+    <div class="section-inner">
+      <div class="section-label reveal-up"><span>05</span> — Certifications</div>
+      <h2 class="section-title reveal-up">Certified &<br/><em>Verified</em></h2>
+
+      <div class="certs-grid">
+        <div class="cert-card glass-card reveal-left">
+          <div class="cert-badge"><i class="fas fa-award"></i></div>
+          <div class="cert-body">
+            <div class="cert-issuer">ServiceNow</div>
+            <h3 class="cert-title">Certified System Administrator</h3>
+            <div class="cert-abbr">CSA</div>
+            <div class="cert-id">Cert No. 24692927</div>
+          </div>
+          <div class="cert-shine"></div>
+        </div>
+        <div class="cert-card glass-card reveal-right">
+          <div class="cert-badge cert-badge-2"><i class="fas fa-code"></i></div>
+          <div class="cert-body">
+            <div class="cert-issuer">ServiceNow</div>
+            <h3 class="cert-title">Certified Application Developer</h3>
+            <div class="cert-abbr">CAD</div>
+            <div class="cert-id">Cert No. 24698672</div>
+          </div>
+          <div class="cert-shine"></div>
+        </div>
+
+        <div class="cert-card glass-card reveal-up pub-card">
+          <div class="cert-badge cert-badge-3"><i class="fas fa-book-open"></i></div>
+          <div class="cert-body">
+            <div class="cert-issuer">IJCRT · Publication</div>
+            <h3 class="cert-title">Forecasting Gold Prices Leveraging Machine Learning Algorithm</h3>
+            <div class="cert-id">International Journal of Creative Research Thoughts</div>
+          </div>
+          <div class="cert-shine"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section education-section" id="education">
+    <div class="section-inner">
+      <div class="section-label reveal-up"><span>06</span> — Education</div>
+      <h2 class="section-title reveal-up">Academic<br/><em>Foundation</em></h2>
+
+      <div class="edu-timeline">
+        <div class="edu-item reveal-up" data-delay="0">
+          <div class="edu-year">2024</div>
+          <div class="edu-card glass-card">
+            <div class="edu-icon"><i class="fas fa-university"></i></div>
+            <div class="edu-info">
+              <div class="edu-degree">Master of Computer Applications (MCA)</div>
+              <div class="edu-school">SOA University · Bhubaneswar</div>
+              <div class="edu-grade grade-high">9.63 CGPA</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-item reveal-up" data-delay="150">
+          <div class="edu-year">2020</div>
+          <div class="edu-card glass-card">
+            <div class="edu-icon"><i class="fas fa-leaf"></i></div>
+            <div class="edu-info">
+              <div class="edu-degree">B.Sc. Botany</div>
+              <div class="edu-school">Deogarh Degree College · Deogarh, Odisha</div>
+              <div class="edu-grade">62.2%</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-item reveal-up" data-delay="300">
+          <div class="edu-year">2017</div>
+          <div class="edu-card glass-card">
+            <div class="edu-icon"><i class="fas fa-school"></i></div>
+            <div class="edu-info">
+              <div class="edu-degree">12th — CHSE (PCM)</div>
+              <div class="edu-school">Anchalik College · Deogarh, Odisha</div>
+              <div class="edu-grade">55.6%</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="edu-item reveal-up" data-delay="450">
+          <div class="edu-year">2015</div>
+          <div class="edu-card glass-card">
+            <div class="edu-icon"><i class="fas fa-book"></i></div>
+            <div class="edu-info">
+              <div class="edu-degree">10th — BSE</div>
+              <div class="edu-school">Raja Basudev High School · Deogarh, Odisha</div>
+              <div class="edu-grade">71.5%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="section-inner">
+      <div class="section-label reveal-up"><span>07</span> — Contact</div>
+      <h2 class="section-title reveal-up">Let's Build<br/><em>Something</em></h2>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <p class="contact-desc">Have an AI/ML project in mind? Looking for a developer who can bridge research and production? Let's talk.</p>
+
+          <div class="contact-links">
+            <a href="mailto:samitinjay1999@gmail.com" class="contact-link">
+              <div class="cl-icon"><i class="fas fa-envelope"></i></div>
+              <div class="cl-text">
+                <span class="cl-label">Email</span>
+                <span class="cl-val">samitinjay1999@gmail.com</span>
+              </div>
+              <i class="fas fa-arrow-right cl-arrow"></i>
+            </a>
+            <a href="tel:+918260889572" class="contact-link">
+              <div class="cl-icon"><i class="fas fa-phone"></i></div>
+              <div class="cl-text">
+                <span class="cl-label">Phone</span>
+                <span class="cl-val">+91 8260889572</span>
+              </div>
+              <i class="fas fa-arrow-right cl-arrow"></i>
+            </a>
+            <a href="https://linkedin.com/in/samitinjay-mishra-0829171b7" target="_blank" class="contact-link">
+              <div class="cl-icon"><i class="fab fa-linkedin"></i></div>
+              <div class="cl-text">
+                <span class="cl-label">LinkedIn</span>
+                <span class="cl-val">samitinjay-mishra</span>
+              </div>
+              <i class="fas fa-arrow-right cl-arrow"></i>
+            </a>
+            <a href="https://github.com/Samitinjay1999" target="_blank" class="contact-link">
+              <div class="cl-icon"><i class="fab fa-github"></i></div>
+              <div class="cl-text">
+                <span class="cl-label">GitHub</span>
+                <span class="cl-val">Samitinjay1999</span>
+              </div>
+              <i class="fas fa-arrow-right cl-arrow"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form glass-card" id="contactForm">
+            <div class="cf-field">
+              <label>Your Name</label>
+              <input type="text" placeholder="e.g. John Doe" />
+            </div>
+            <div class="cf-field">
+              <label>Email Address</label>
+              <input type="email" placeholder="you@company.com" />
+            </div>
+            <div class="cf-field">
+              <label>Subject</label>
+              <input type="text" placeholder="What's this about?" />
+            </div>
+            <div class="cf-field">
+              <label>Message</label>
+              <textarea rows="5" placeholder="Tell me about your project..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>SM<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-text">Built with passion · Powered by AI</p>
+      <p class="footer-copy">© 2025 Samitinjay Mishra. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
